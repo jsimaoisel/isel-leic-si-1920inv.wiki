@@ -1,3 +1,5 @@
+# Mapa de discussões, turmas 51D e 51N
+
 * Substituir --- pela identificação do grupo e número dos alunos.
 * Exemplo: G01-51D 11111 22222 33333
 * Exemplo: G01-51N 11111 22222 33333
